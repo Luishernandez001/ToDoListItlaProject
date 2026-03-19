@@ -1,0 +1,7 @@
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\publish\ToDoListApp.pdb
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\publish\D3DCompiler_47_cor3.dll
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\publish\PenImc_cor3.dll
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\publish\PresentationNative_cor3.dll
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\publish\vcruntime140_cor3.dll
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\publish\wpfgfx_cor3.dll
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\publish\ToDoListApp.exe

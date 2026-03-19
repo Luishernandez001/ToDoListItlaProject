@@ -1,0 +1,16 @@
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\bin\Debug\net8.0-windows\ToDoListApp.exe
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\bin\Debug\net8.0-windows\ToDoListApp.deps.json
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\bin\Debug\net8.0-windows\ToDoListApp.runtimeconfig.json
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\bin\Debug\net8.0-windows\ToDoListApp.dll
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\bin\Debug\net8.0-windows\ToDoListApp.pdb
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\obj\Debug\net8.0-windows\TodoListApp.MainForm.resources
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\obj\Debug\net8.0-windows\ToDoListApp.csproj.GenerateResource.cache
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\obj\Debug\net8.0-windows\ToDoListApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\obj\Debug\net8.0-windows\ToDoListApp.AssemblyInfoInputs.cache
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\obj\Debug\net8.0-windows\ToDoListApp.AssemblyInfo.cs
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\obj\Debug\net8.0-windows\ToDoListApp.csproj.CoreCompileInputs.cache
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\obj\Debug\net8.0-windows\ToDoListApp.dll
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\obj\Debug\net8.0-windows\refint\ToDoListApp.dll
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\obj\Debug\net8.0-windows\ToDoListApp.pdb
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\obj\Debug\net8.0-windows\ToDoListApp.genruntimeconfig.cache
+C:\Users\luish\OneDrive\Escritorio\ToDoListApp\ToDoListApp\obj\Debug\net8.0-windows\ref\ToDoListApp.dll
